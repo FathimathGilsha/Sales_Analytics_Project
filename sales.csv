@@ -1,0 +1,6 @@
+Product,Category,Price,Quantity,Cost,Date
+Pen,Stationery,10,50,6,2026-05-01
+Notebook,Stationery,50,30,35,2026-05-01
+Pencil,Stationery,5,100,2,2026-05-02
+Eraser,Stationery,3,80,1,2026-05-02
+Bag,Accessories,500,10,350,2026-05-03
